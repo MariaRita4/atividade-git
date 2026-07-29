@@ -1,0 +1,100 @@
+Comando 
+Descrição / Finalidade 
+Exemplo de Uso
+git init 
+Inicializa um novo 
+repositório Git local dentro da pasta atual.
+git init
+git status 
+Exibe o estado atual dos arquivos (não rastreados, modificados ou prontos 
+para commit).
+git status
+git add <arquivo> 
+Adiciona um arquivo 
+específico para a área de preparação (staging area).
+git add 
+"atividade.txt"
+git add . 
+Adiciona todas as 
+alterações e novos arquivos da pasta atual para a 
+staging area.
+git add .
+git commit -m 
+"mensagem"
+Grava o pacote de 
+alterações no histórico local com uma mensagem
+git commit -m 
+"Adiciona guia de 
+comandos"
+
+
+
+Comando 
+Descrição / Finalidade 
+Exemplo de Uso
+
+
+explicativa.
+
+
+git log 
+Exibe o histórico completo de commits realizados no repositório.
+git log
+git remote add origin 
+<URL>
+Vincula o repositório local ao repositório remoto criado no GitHub.
+git remote add origin 
+https://github.com/us 
+uario/repositorio.git
+git push origin master 
+Envia as alterações e 
+commits da branch local para o GitHub.
+git push origin 
+master
+
+
+
+2. Questões de Fixação 
+1. O que é versionamento de código e qual a sua principal vantagem? 
+R: O versionamento é o processo de registrar, rastrear e gerenciar alterações feitas em arquivos, documentos ou códigos ao longo do tempo, assim facilitando a recuperação de versões anteriores.
+
+2. Qual é a função do comando git status dentro de um repositório? 
+R:O Git status exibe o estado atual dos arquivos.
+
+3. Qual comando deve ser utilizado para transformar uma pasta comum do sistema em um repositório Git? 
+		R:Git Init.
+
+4. O que significa um arquivo estar na condição Untracked (não rastreado)? 
+R: Significa que ele existe no diretório do trabalho mas ainda não foi incluído no histórico do repositório.
+
+5. Para que serve o comando git add . e qual a diferença em relação a git add <nome_do_arquivo>? 
+R: Git Add serve para preparar todos os arquivos novos e modificados do diretório atual para o próximo commit com o git add atuando em massa enquanto o git add <nome_do_arquivo> atua somente sobre um arquivo específico.
+
+6. Explique a finalidade da flag -m no comando git commit -m "mensagem".
+R: Enviar uma mensagem durante o commit mostrando áreas do projeto e facilitando a busca de palavras chave.
+
+ 7. O que acontece se executarmos git commit sem informar a mensagem de confirmação? 
+R:O git abre o seu editor de texto padrão para o usuário digitar sua mensagem e deixar claro o que foi alterado.
+
+8. Qual comando é utilizado para visualizar o histórico de commits já realizados no repositório? 
+R:Git log
+
+9. Para que serve o comando git remote add origin <URL>? 
+R:Vincula o repositorio local ao repositorio remoto do github.
+
+10. Qual a diferença entre um repositório local e um repositório remoto no GitHub? 
+R:O repositório local se encontra dentro da máquina do usuário enquanto o repositório remoto é encontrado na nuvem o que facilita o acesso entre as máquinas.
+
+11. Qual comando é utilizado para enviar as atualizações locais para o GitHub? 
+R:git push origin master
+12. Por que é recomendável utilizar arquivos .txt ou .md em vez de arquivos .docx ao versionar com o Git? 
+R:Por que esse tipo de arquivo é composto de texto puro.
+
+13. O que representa a pasta oculta .git criada na raiz do projeto?
+R:O núcleo do projeto de controle da versão.
+
+14. Se você modificar um arquivo que já passou por um commit, qual será o status dele exibido pelo Git? 
+R:O status será modified (modificado).
+
+15. O que deve ser feito antes de executar o comando git push pela primeira vez em um projeto novo? 
+R: Inicializar o repositório local, criar um commit com os arquivos e conectar o projeto ao repositório remoto.
